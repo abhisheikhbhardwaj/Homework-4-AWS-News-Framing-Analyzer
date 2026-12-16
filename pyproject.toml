@@ -5,7 +5,9 @@ description = "Cross-Lingual European News Framing Analyzer using AWS AI Service
 requires-python = ">=3.13"
 dependencies = [
     "boto3>=1.35.0",
+    "matplotlib>=3.11.2",
     "pandas>=2.2.0",
     "plotly>=5.24.0",
     "streamlit>=1.40.0",
+    "tabulate>=0.10.0",
 ]
