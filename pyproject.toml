@@ -1,22 +1,11 @@
 [project]
 name = "homework-4"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "abhisheikhbhardwaj", email = "bhardwaj_abhishek@student.ceu.edu" }
-]
+description = "Cross-Lingual European News Framing Analyzer using AWS AI Services"
 requires-python = ">=3.13"
 dependencies = [
-    "boto3>=1.45.1",
-    "pandas>=3.1.2",
-    "plotly>=7.2.0",
-    "streamlit>=1.68.0",
+    "boto3>=1.35.0",
+    "pandas>=2.2.0",
+    "plotly>=5.24.0",
+    "streamlit>=1.40.0",
 ]
-
-[project.scripts]
-homework-4 = "homework_4:main"
-
-[build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
-build-backend = "uv_build"
